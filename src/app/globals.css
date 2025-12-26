@@ -1,26 +1,30 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+
+/* =========================
+   INIKOLA — PREMIUM BASE TOKENS
+   ========================= */
+:root{
+  --bg: 255 255 255;
+  --fg: 10 10 10;
+  --muted: 110 110 120;
+  --card: 250 250 252;
+  --stroke: 230 232 240;
+
+  /* Accent (calm premium blue) */
+  --accent: 37 99 235;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html, body{
+  height: 100%;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+body{
+  color: rgb(var(--fg));
+  background:
+    radial-gradient(1200px 700px at 10% 0%, rgba(var(--accent),0.08), transparent 55%),
+    radial-gradient(900px 600px at 90% 10%, rgba(0,0,0,0.04), transparent 60%),
+    linear-gradient(180deg, rgba(var(--bg),1), rgba(var(--bg),1));
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
 }
